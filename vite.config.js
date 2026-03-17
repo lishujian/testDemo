@@ -5,7 +5,7 @@ import vue from '@vitejs/plugin-vue'
 import vueDevTools from 'vite-plugin-vue-devtools'
 
 export default defineConfig({
-  base: '/testDemo/',   // 这里改成仓库名
+  // base: '/testDemo/',   // 这里改成仓库名
   plugins: [
     vue(),
     vueDevTools(),
